@@ -1,0 +1,10 @@
+../STM_DRIVERS/LCD.c:10:6:_delay_ms	2
+../STM_DRIVERS/LCD.c:13:6:LCD_SEND_EN	1
+../STM_DRIVERS/LCD.c:19:6:LCD_write_CMD	2
+../STM_DRIVERS/LCD.c:43:6:LCD_Init	1
+../STM_DRIVERS/LCD.c:69:6:LCD_write_data	1
+../STM_DRIVERS/LCD.c:91:6:LCD_write_string	2
+../STM_DRIVERS/LCD.c:103:6:LCD_setcerser	3
+../STM_DRIVERS/LCD.c:112:6:LCD_clear	1
+../STM_DRIVERS/LCD.c:116:6:LCD_write_FLOATnumber	1
+../STM_DRIVERS/LCD.c:121:6:LCD_write_INTnumber	1

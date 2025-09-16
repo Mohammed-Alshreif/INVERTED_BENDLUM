@@ -1,0 +1,10 @@
+15:48:46 **** Incremental Build of configuration Debug for project INVERTED_BENDLUM ****
+make -j16 all 
+arm-none-eabi-size   INVERTED_BENDLUM.axf 
+   text	   data	    bss	    dec	    hex	filename
+  12220	    140	   1764	  14124	   372c	INVERTED_BENDLUM.axf
+Finished building: default.size.stdout
+ 
+
+15:48:46 Build Finished. 0 errors, 0 warnings. (took 290ms)
+

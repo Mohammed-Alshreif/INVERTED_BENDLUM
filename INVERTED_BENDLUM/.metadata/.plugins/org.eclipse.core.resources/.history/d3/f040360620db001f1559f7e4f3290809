@@ -1,0 +1,140 @@
+/**
+ ******************************************************************************
+ * @file           : main.c
+ * @author         : Mohammed Adel Alshreif
+ * @brief          : PID
+ ******************************************************************************
+ */
+#include "stm32_speed_DRIVER.h"
+#include "STM32_TIMERS_DRIVER.h"
+#include "stm32f103c6_USART_SRIVER.h"
+#include "math.h"
+//===================================
+#define clk 36000000
+#define max_position 10000
+
+//=============-PID-=================
+const float kp=1100,kd=0,ki=.01;
+float prev_error,error,pid_d,integral;
+long pid_read;
+int pid_res;
+long current_position = 0;
+long steps_to_move;
+//===================================
+long PID (long target_position,long actual_position);//pid function
+void intA();// Encoder ISR function
+void stepper_motor_move(long position,long pid);
+//===================================
+uint32_t Motor_POSETION ;
+//===================================
+int X=0;
+char text[4]={0};
+
+int main(void)
+{
+	//*******************************************************
+	//=====================SYSTEM INIT ======================
+	//*******************************************************
+	MCAL_speed_init(CLK_SORC_IN_CLK8MHz, mood_FAST_MOOD_36MHzCORE);//speed of CPU to 36MHz
+	USART_INIT(USART1, mode_RX_TX_ENABLE, word_length_8, stop_bits_1, baud_rate_9600, parity_none,clk);
+	EXTI(GPIOA,pin4,EXTI_Trigger_Rising,intA);// INIT external interrupt to encoder
+
+	//*******************************************************
+	//===================== WHILE ===========================
+	//*******************************************************
+
+	while(1){
+		pid_read=PID(0,X);
+		if(X>100||X<-100){
+			stepper_motor_steps_STOP();
+		}
+		else{
+			if(pid_read>10){//right control
+				//stepper_motor_move(200,pid_read);
+				stepper_motor_steps(CH_3,GPIOB,pin10 ,2000, 50,(pid_read+1000),direction_clk, clk);
+			}
+			else if (pid_read<-10) {
+				//stepper_motor_move(-200,-pid_read);
+				stepper_motor_steps(CH_3,GPIOB,pin10 ,2000, 50,(-pid_read+1000),direction_unticlk, clk);
+			}
+			else{//stop range
+				stepper_motor_steps_STOP();
+			}
+		}
+
+		//		stepper_motor_move(500);
+		//		stepper_motor_move(-500);
+
+
+		//analysis
+		//*******************************************************
+		//==================-SEND_ANALYSIS- =====================
+		//*******************************************************
+		USART_SEND_STRING(USART1,"\n");
+		delay(2, U_ms, clk);
+		sprintf(text," %d", X);
+		USART_SEND_STRING(USART1,text);
+		delay(5, U_ms, clk);
+		USART_SEND_STRING(USART1," ");
+		delay(2, U_ms, clk);
+		sprintf(text,"%d",(int)pid_read);
+		USART_SEND_STRING(USART1,text);
+		delay(5, U_ms, clk);
+
+		//===========================================================
+
+	}
+}
+
+
+
+//*******************************************************
+//===================== -PID- ===========================
+//*******************************************************
+long PID (long target_position,long actual_position){
+
+	error = target_position - actual_position;
+	pid_d =error - prev_error;
+	integral+=error;
+	pid_res =error * kp + pid_d * kd+integral*ki;
+
+	if(pid_res<-max_position){
+		pid_res=-max_position;
+	}
+
+	if(pid_res>max_position){
+		pid_res=max_position;
+	}
+
+	prev_error=error;
+	return pid_res ;
+}
+
+
+//*******************************************************
+//===================== encoder ISR =====================
+//*******************************************************
+void intA(){
+	if(READ_PIN(GPIOA, pin5) > 0){
+		X--;
+	}
+	else{
+		X++;
+	}
+}
+//*******************************************************
+//===================== Stepper motor move===============
+//*******************************************************
+void stepper_motor_move(long position,long pid){
+	steps_to_move =position - current_position;
+	if(steps_to_move>0){
+		stepper_motor_steps(CH_3,GPIOB,pin10 ,steps_to_move, 50,(pid+1000),direction_clk, clk);
+	}else if(steps_to_move<0) {
+		stepper_motor_steps(CH_3,GPIOB,pin10 ,-steps_to_move, 50, (pid+1000),direction_unticlk, clk);
+	}else{
+		stepper_motor_steps_STOP();
+	}
+
+	current_position = position;
+
+}

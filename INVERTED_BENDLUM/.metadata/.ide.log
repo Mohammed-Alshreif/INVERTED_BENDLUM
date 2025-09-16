@@ -1,0 +1,802 @@
+2025-01-24 13:24:22,237 [INFO] Activator:178 - 
+
+
+2025-01-24 13:24:22,240 [INFO] Activator:179 - !SESSION log4j initialized
+2025-01-24 13:24:28,357 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824
+2025-01-24 13:24:28,373 [INFO] DbMcusXml:70 - Set database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/mcu/
+2025-01-24 13:24:28,378 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/boardmanager/
+2025-01-24 13:24:28,379 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,379 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,383 [INFO] DbExamples:326 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,395 [INFO] DbMcusDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,398 [INFO] DbMcusJson:63 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,399 [INFO] DbBoardsDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,400 [INFO] DbBoardsJson:56 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,404 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-01-24 13:24:28,408 [INFO] DbExamplesSqlite:800 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,556 [INFO] RulesReader:52 - Compatibility file has been processed (209 Rules)
+2025-01-24 13:24:28,665 [INFO] MicroXplorer:564 - Detected Java Version = 1.8.0_252
+2025-01-24 13:24:28,666 [INFO] DbMcusXml:70 - Set database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/mcu/
+2025-01-24 13:24:28,666 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/boardmanager/
+2025-01-24 13:24:28,667 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,667 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,667 [INFO] DbExamples:326 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,667 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,668 [INFO] DbMcusDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,668 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,668 [INFO] DbMcusJson:63 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,668 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,668 [INFO] DbBoardsDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,668 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,669 [INFO] DbBoardsJson:56 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,669 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,669 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,669 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-01-24 13:24:28,669 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,669 [INFO] DbExamplesSqlite:800 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,752 [INFO] MainPanel:189 - HeapMemory: 268435456
+2025-01-24 13:24:28,845 [INFO] DbMcusXml:70 - Set database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/mcu/
+2025-01-24 13:24:28,846 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/boardmanager/
+2025-01-24 13:24:28,846 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,846 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,847 [INFO] DbExamples:326 - Set plugin images path to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/
+2025-01-24 13:24:28,847 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,848 [INFO] DbMcusDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,848 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,848 [INFO] DbMcusJson:63 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,848 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,848 [INFO] DbBoardsDocs:112 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,849 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,849 [INFO] DbBoardsJson:56 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,849 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,849 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,849 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-01-24 13:24:28,849 [WARN] DbFile:36 - Overriding database path with different value: C:\Users\20102\.stmcufinder\plugins\mcufinder/ => C:\Users\20102\.stmcufinder\plugins\mcufinder
+2025-01-24 13:24:28,850 [INFO] DbExamplesSqlite:800 - Set database path to: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/
+2025-01-24 13:24:28,870 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824
+2025-01-24 13:24:28,872 [INFO] PluginManage:178 - Search for loadable plugins [exclusion list=, ]
+2025-01-24 13:24:28,874 [INFO] PluginManage:292 - Check plugin analytics
+2025-01-24 13:24:33,596 [INFO] AnalyticsPlugin:203 - Accepted Software Licenses: 
+2025-01-24 13:24:33,597 [INFO] AnalyticsPlugin:205 - Accepted CMSIS Pack Licenses: 
+2025-01-24 13:24:33,597 [INFO] AnalyticsPlugin:207 - Accepted Firmware Licenses: 
+2025-01-24 13:24:33,598 [INFO] PluginManage:342 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-01-24 13:24:33,598 [INFO] PluginManage:292 - Check plugin clock
+2025-01-24 13:24:33,635 [INFO] PluginManage:342 - Loaded plugin clock (category:base,tabindex:2)
+2025-01-24 13:24:33,635 [INFO] PluginManage:292 - Check plugin ddr
+2025-01-24 13:24:33,638 [INFO] PluginManage:342 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-01-24 13:24:33,639 [INFO] PluginManage:292 - Check plugin filemanager
+2025-01-24 13:24:33,797 [INFO] PluginManage:342 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-01-24 13:24:33,798 [INFO] PluginManage:292 - Check plugin ipmanager
+2025-01-24 13:24:33,808 [INFO] PluginManage:342 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-01-24 13:24:33,809 [INFO] PluginManage:292 - Check plugin pinoutandconfiguration
+2025-01-24 13:24:33,837 [INFO] PluginManage:342 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-01-24 13:24:33,837 [INFO] PluginManage:292 - Check plugin pinoutconfig
+2025-01-24 13:24:33,892 [INFO] PluginManage:342 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-01-24 13:24:33,893 [INFO] PluginManage:292 - Check plugin power
+2025-01-24 13:24:33,924 [INFO] PluginManage:342 - Loaded plugin power (category:power,tabindex:4)
+2025-01-24 13:24:33,924 [INFO] PluginManage:292 - Check plugin projectmanager
+2025-01-24 13:24:33,949 [INFO] PluginManage:342 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2025-01-24 13:24:33,950 [INFO] PluginManage:292 - Check plugin thirdparty
+2025-01-24 13:24:34,424 [INFO] ThirdPartyDb:333 - Open Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) : 131 ms. number of Sw pack : 108
+2025-01-24 13:24:34,431 [INFO] PluginManage:342 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-01-24 13:24:34,432 [INFO] PluginManage:292 - Check plugin tools
+2025-01-24 13:24:34,545 [INFO] PluginManage:342 - Loaded plugin tools (category:base,tabindex:7)
+2025-01-24 13:24:34,545 [INFO] PluginManage:292 - Check plugin tutovideos
+2025-01-24 13:24:34,844 [INFO] PluginManage:342 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-01-24 13:24:34,844 [INFO] PluginManage:292 - Check plugin updater
+2025-01-24 13:24:34,857 [INFO] PluginManage:342 - Loaded plugin updater (category:base,tabindex:12)
+2025-01-24 13:24:34,858 [INFO] PluginManage:265 - PluginManage : Loaded plugins [13]
+2025-01-24 13:24:35,095 [INFO] PinOutPanel:1418 - setPackage(No Configuration,No Configuration)
+2025-01-24 13:24:35,218 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,219 [INFO] PluginManager:200 - loadIPPluginJar : add adc
+2025-01-24 13:24:35,281 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,281 [INFO] PluginManager:200 - loadIPPluginJar : add aes
+2025-01-24 13:24:35,357 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,357 [INFO] PluginManager:200 - loadIPPluginJar : add can
+2025-01-24 13:24:35,411 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,411 [INFO] PluginManager:200 - loadIPPluginJar : add comp
+2025-01-24 13:24:35,485 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,485 [INFO] PluginManager:200 - loadIPPluginJar : add cryp
+2025-01-24 13:24:35,563 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,563 [INFO] PluginManager:200 - loadIPPluginJar : add dfsdm
+2025-01-24 13:24:35,641 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,647 [INFO] PluginManager:200 - loadIPPluginJar : add dma
+2025-01-24 13:24:35,719 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,719 [INFO] PluginManager:200 - loadIPPluginJar : add fatfs
+2025-01-24 13:24:35,817 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,817 [INFO] PluginManager:200 - loadIPPluginJar : add fmc
+2025-01-24 13:24:35,838 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,838 [INFO] PluginManager:200 - loadIPPluginJar : add freertos
+2025-01-24 13:24:35,923 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:35,924 [INFO] PluginManager:200 - loadIPPluginJar : add genericplugin
+2025-01-24 13:24:36,086 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,087 [INFO] PluginManager:200 - loadIPPluginJar : add gfxmmu
+2025-01-24 13:24:36,307 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,308 [INFO] PluginManager:200 - loadIPPluginJar : add gic
+2025-01-24 13:24:36,333 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,333 [INFO] PluginManager:200 - loadIPPluginJar : add gpio
+2025-01-24 13:24:36,452 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,452 [INFO] PluginManager:200 - loadIPPluginJar : add gtzc
+2025-01-24 13:24:36,526 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,527 [INFO] PluginManager:200 - loadIPPluginJar : add hash
+2025-01-24 13:24:36,637 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,638 [INFO] PluginManager:200 - loadIPPluginJar : add i2c
+2025-01-24 13:24:36,733 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,734 [INFO] PluginManager:200 - loadIPPluginJar : add i2s
+2025-01-24 13:24:36,751 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,751 [INFO] PluginManager:200 - loadIPPluginJar : add ipddr
+2025-01-24 13:24:36,832 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,832 [INFO] PluginManager:200 - loadIPPluginJar : add ltdc
+2025-01-24 13:24:36,850 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,850 [INFO] PluginManager:200 - loadIPPluginJar : add mdma
+2025-01-24 13:24:36,870 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,871 [INFO] PluginManager:200 - loadIPPluginJar : add nvic
+2025-01-24 13:24:36,942 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:36,942 [INFO] PluginManager:200 - loadIPPluginJar : add opamp
+2025-01-24 13:24:37,061 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,061 [INFO] PluginManager:200 - loadIPPluginJar : add openamp
+2025-01-24 13:24:37,165 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,166 [INFO] PluginManager:200 - loadIPPluginJar : add pdm2pcm
+2025-01-24 13:24:37,188 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,193 [INFO] PluginManager:200 - loadIPPluginJar : add plateformsettings
+2025-01-24 13:24:37,256 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,257 [INFO] PluginManager:200 - loadIPPluginJar : add quadspi
+2025-01-24 13:24:37,277 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,277 [INFO] PluginManager:200 - loadIPPluginJar : add resmgrutility
+2025-01-24 13:24:37,374 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,375 [INFO] PluginManager:200 - loadIPPluginJar : add sai
+2025-01-24 13:24:37,452 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,452 [INFO] PluginManager:200 - loadIPPluginJar : add spi
+2025-01-24 13:24:37,552 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,553 [INFO] PluginManager:200 - loadIPPluginJar : add stm32_wpan
+2025-01-24 13:24:37,611 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,611 [INFO] PluginManager:200 - loadIPPluginJar : add tim
+2025-01-24 13:24:37,725 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,725 [INFO] PluginManager:200 - loadIPPluginJar : add touchsensing
+2025-01-24 13:24:37,792 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,792 [INFO] PluginManager:200 - loadIPPluginJar : add tracer_emb
+2025-01-24 13:24:37,850 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,850 [INFO] PluginManager:200 - loadIPPluginJar : add ts
+2025-01-24 13:24:37,910 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,910 [INFO] PluginManager:200 - loadIPPluginJar : add tsc
+2025-01-24 13:24:37,966 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:37,966 [INFO] PluginManager:200 - loadIPPluginJar : add ucpd
+2025-01-24 13:24:38,056 [INFO] IPUIPlugin:64 - create IPUIPlugin
+2025-01-24 13:24:38,057 [INFO] PluginManager:200 - loadIPPluginJar : add usart
+2025-01-24 13:24:38,785 [INFO] CubeProgrammer:457 - [DDR PANEL] - PathOfProgrammer: null
+2025-01-24 13:24:39,573 [FATAL] Updater:282 - Updater called before beeing initialized
+2025-01-24 13:24:39,762 [FATAL] Updater:282 - Updater called before beeing initialized
+2025-01-24 13:24:39,762 [WARN] ThirdParty:775 - waiting for thirdparty lock release [close project]
+2025-01-24 13:24:39,763 [INFO] ThirdParty:777 - entering critical section [close project]
+2025-01-24 13:24:39,764 [INFO] ThirdParty:790 - exiting critical section [close project]
+2025-01-24 13:24:39,767 [INFO] PinOutPanel:1418 - setPackage(No Configuration,No Configuration)
+2025-01-24 13:24:39,767 [FATAL] Updater:282 - Updater called before beeing initialized
+2025-01-24 13:24:39,783 [ERROR] Updater:967 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-01-24 13:24:39,785 [INFO] CubeProgrammer:457 - [DDR PANEL] - PathOfProgrammer: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.win32_1.4.0.202007081208\tools\bin
+2025-01-24 13:24:39,790 [INFO] ProgrammerExecThread:148 - [ProgrammerAPI] CubeProgrammer command construction: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.win32_1.4.0.202007081208\tools\bin\STM32_Programmer_CLI.exe -l
+2025-01-24 13:24:40,118 [INFO] MainDdrPanel:49 - [DDR PANEL] SETTER - Set cubeProgrammerPath to: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.cubeprogrammer.win32_1.4.0.202007081208\tools\bin
+2025-01-24 13:24:40,271 [INFO] Updater:904 - Updater Version found : 6.0.0
+2025-01-24 13:24:40,293 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824
+2025-01-24 13:24:40,978 [INFO] MainUpdater:2268 - connection check result : 10
+2025-01-24 13:24:40,979 [INFO] MainUpdater:2935 - Updater definition file requires update
+2025-01-24 13:24:40,980 [INFO] MainUpdater:239 - Updater Check For Update Now.
+2025-01-24 13:24:40,981 [INFO] MicroXplorer:414 - Change Database Version : DB.6.0.0
+2025-01-24 13:24:41,375 [INFO] ServerAccessManage:348 - Download File updaters.zip
+2025-01-24 13:24:41,634 [INFO] FileExtend:225 - Unzip File : updaters.zip
+2025-01-24 13:24:41,635 [INFO] FileExtend:240 - Standard Zip Deflate
+2025-01-24 13:24:43,053 [INFO] ServerAccessManage:348 - Download File PacksControlFlags.xml
+2025-01-24 13:24:43,449 [WARN] IntegrityCheckThread:61 - waiting for thirdparty lock release [integrity check]
+2025-01-24 13:24:43,449 [INFO] IntegrityCheckThread:63 - entering critical section [integrity check]
+2025-01-24 13:24:43,449 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:24:43,622 [INFO] ServerAccessManage:348 - Download File cubemx.pidx
+2025-01-24 13:24:44,284 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.FP-ATR-ASTRA1.pdsc
+2025-01-24 13:24:46,463 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:24:46,585 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-AI.pdsc
+2025-01-24 13:24:49,477 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:24:52,128 [INFO] MainUpdater:2268 - connection check result : 10
+2025-01-24 13:24:52,507 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:24:53,750 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-BLEMGR.pdsc
+2025-01-24 13:24:54,619 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:24:55,514 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:24:58,525 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:01,534 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:02,967 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-FREERTOS.pdsc
+2025-01-24 13:25:03,694 [INFO] McuFinderGlobals:40 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-01-24 13:25:03,862 [INFO] CrossSelectorPresenter:1330 - Cross Selector saved comparison directory: C:\Users\20102\.stmcufinder\plugins\mcufinder\mcu\cs_comparisons_mx
+2025-01-24 13:25:03,869 [INFO] MultiScanPanel:193 - Auto-refresh data requested => check proxy status ongoing
+2025-01-24 13:25:03,872 [INFO] FinderPluginLoader:87 - Searching for filters in installed packs
+2025-01-24 13:25:03,874 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/mcu/families.xml
+2025-01-24 13:25:04,559 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:04,625 [INFO] DbMcusJson:92 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:05,430 [INFO] DbMcus:175 - Found 1761 MCUs (1722 are supported by CubeMX, 1911 are visible in CubeMX)
+2025-01-24 13:25:05,436 [INFO] ApiDb:201 - Load user favorites file C:\Users\20102/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-01-24 13:25:05,436 [INFO] ApiDb:205 - User favorites MCUs=[]
+2025-01-24 13:25:05,437 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2025-01-24 13:25:05,865 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-GNSS1.pdsc
+2025-01-24 13:25:05,895 [ERROR] WebUtils:355 - Updater is busy
+2025-01-24 13:25:05,895 [WARN] DetailPanel:334 - Failed to get advertising image, set to default
+2025-01-24 13:25:06,163 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,164 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,164 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,164 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,165 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,183 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,183 [ERROR] WebUtils:615 - Updater is busy
+2025-01-24 13:25:06,184 [ERROR] DbUtils:114 - File not found: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/mcusDocs.json._tmp_
+2025-01-24 13:25:06,185 [WARN] DbUtils:163 - success is not a boolean!
+2025-01-24 13:25:06,185 [ERROR] DbMcusDocs:83 - No MCUs documents found !
+2025-01-24 13:25:06,185 [ERROR] DbFile:108 - Temporary file not found: C:\Users\20102\.stmcufinder\plugins\mcufinder\mcu\mcusDocs.json._tmp_
+2025-01-24 13:25:06,204 [INFO] DbMcusDocs:145 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:06,546 [INFO] DbMcusDocs:81 - Found 682 MCUs documents
+2025-01-24 13:25:06,547 [INFO] ApiDb:226 - Save user favorites file C:\Users\20102/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-01-24 13:25:06,548 [INFO] ApiDb:230 - User favorites MCUs=[]
+2025-01-24 13:25:06,548 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/mcu/families.xml
+2025-01-24 13:25:06,650 [ERROR] DbUtils:114 - File not found: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/mcusFeaturesAndDescription.json._tmp_
+2025-01-24 13:25:06,650 [WARN] DbUtils:163 - success is not a boolean!
+2025-01-24 13:25:06,650 [ERROR] DbFile:108 - Temporary file not found: C:\Users\20102\.stmcufinder\plugins\mcufinder\mcu\mcusFeaturesAndDescription.json._tmp_
+2025-01-24 13:25:06,654 [INFO] DbMcus:175 - Found 1761 MCUs (1722 are supported by CubeMX, 1722 are visible in CubeMX)
+2025-01-24 13:25:06,654 [INFO] ApiDb:201 - Load user favorites file C:\Users\20102/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-01-24 13:25:06,655 [INFO] ApiDb:205 - User favorites MCUs=[]
+2025-01-24 13:25:06,655 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2025-01-24 13:25:06,729 [INFO] McuFilterPanel:245 - Update 0 favorites MCUs
+2025-01-24 13:25:06,991 [ERROR] DbUtils:114 - File not found: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/boardsDocs.json._tmp_
+2025-01-24 13:25:07,005 [WARN] DbUtils:163 - success is not a boolean!
+2025-01-24 13:25:07,005 [ERROR] DbBoardsDocs:83 - No boards documents found !
+2025-01-24 13:25:07,006 [ERROR] DbFile:108 - Temporary file not found: C:\Users\20102\.stmcufinder\plugins\mcufinder\mcu\boardsDocs.json._tmp_
+2025-01-24 13:25:07,034 [INFO] DbBoardsDocs:145 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:07,120 [INFO] DbBoardsPdsc:94 - Found 23 items
+2025-01-24 13:25:07,144 [INFO] DbBoardsPdsc:94 - Found 9 items
+2025-01-24 13:25:07,167 [INFO] DbBoardsPdsc:94 - Found 29 items
+2025-01-24 13:25:07,183 [INFO] DbBoardsPdsc:94 - Found 1 items
+2025-01-24 13:25:07,204 [INFO] DbBoardsPdsc:94 - Found 44 items
+2025-01-24 13:25:07,225 [INFO] DbBoardsPdsc:94 - Found 40 items
+2025-01-24 13:25:07,240 [INFO] DbBoardsPdsc:94 - Found 2 items
+2025-01-24 13:25:07,254 [INFO] DbBoardsPdsc:94 - Found 4 items
+2025-01-24 13:25:07,260 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (CS42L51-CNZ), n=1
+2025-01-24 13:25:07,260 [WARN] DbBoardsPdsc:258 - Board STM32H735G-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (WM8994ECS/R), n=1
+2025-01-24 13:25:07,263 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Audio, name=, username=Multi-Channel Audio Codec (CS42L51-CNZ), n=1
+2025-01-24 13:25:07,263 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Meter, name=, username=Power-metering and Temperature-monitoring with sigma-delta modulators, n=1
+2025-01-24 13:25:07,263 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Motor, name=, username=Motor Control, n=1
+2025-01-24 13:25:07,265 [ERROR] DbUtils:114 - File not found: C:\Users\20102\.stmcufinder\plugins\mcufinder//mcu/boards.json._tmp_
+2025-01-24 13:25:07,265 [WARN] DbUtils:163 - success is not a boolean!
+2025-01-24 13:25:07,265 [ERROR] DbFile:108 - Temporary file not found: C:\Users\20102\.stmcufinder\plugins\mcufinder\mcu\boards.json._tmp_
+2025-01-24 13:25:07,266 [INFO] DbBoards:117 - Found 152 boards (149 are supported by CubeMX)
+2025-01-24 13:25:07,268 [INFO] DbBoardsDocs:145 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:07,272 [ERROR] DbBoardsDocs:83 - No boards documents found !
+2025-01-24 13:25:07,274 [INFO] DbBoardsDocs:145 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:07,275 [ERROR] DbBoardsDocs:83 - No boards documents found !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-G474E-DPOW1 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-L072Z-LRWAN1 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-L462E-CELL1 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-L475E-IOT01A1 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-L475E-IOT01A2 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board B-L4S5I-IOT01A has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board NUCLEO-F030R8 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board NUCLEO-F031K6 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board NUCLEO-F042K6 has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board NUCLEO-F070RB has no document id list !
+2025-01-24 13:25:07,276 [WARN] DbBoards:127 - board NUCLEO-F072RB has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F091RC has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F103RB has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F207ZG has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F302R8 has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F303K8 has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F303RE has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F303ZE has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F334R8 has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F401RE has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F410RB has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F411RE has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F412ZG has no document id list !
+2025-01-24 13:25:07,277 [WARN] DbBoards:127 - board NUCLEO-F413ZH has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F429ZI has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F439ZI has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F446RE has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F446ZE has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F722ZE has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F746ZG has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-F767ZI has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G031K8 has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G070RB has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G071RB has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G431KB has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G431RB has no document id list !
+2025-01-24 13:25:07,278 [WARN] DbBoards:127 - board NUCLEO-G474RE has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-G491RE has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H723ZG has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H743ZI has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H743ZI2 has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H745ZI-Q has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H753ZI has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H755ZI-Q has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-H7A3ZI-Q has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-L010RB has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-L011K4 has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-L031K6 has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-L053R8 has no document id list !
+2025-01-24 13:25:07,279 [WARN] DbBoards:127 - board NUCLEO-L073RZ has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L152RE has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L412KB has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L412RB-P has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L432KC has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L433RC-P has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L452RE has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L452RE-P has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L476RG has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L496ZG has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L496ZG-P has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L4P5ZG has no document id list !
+2025-01-24 13:25:07,280 [WARN] DbBoards:127 - board NUCLEO-L4R5ZI has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board NUCLEO-L4R5ZI-P has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board NUCLEO-L552ZE-Q has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board NUCLEO-WB55RG has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board P-NUCLEO-WB55 has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board P-NUCLEO-WB55-Nucleo has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board P-NUCLEO-WB55-USBDongle has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-BFA001V1B has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-BFA001V2B has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-IDP005V1 has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-IDP005V2 has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-MKSBOX1V1 has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STEVAL-STWINKT1 has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STM32072B-EVAL has no document id list !
+2025-01-24 13:25:07,281 [WARN] DbBoards:127 - board STM32091C-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32100E-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3210C-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3210E-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3220G-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3221G-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32303C-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32303E-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32373C-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3240G-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM3241G-EVAL has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32429I-EVAL1 has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32439I-EVAL2 has no document id list !
+2025-01-24 13:25:07,282 [WARN] DbBoards:127 - board STM32446E-EVAL has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32469I-EVAL has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32479I-EVAL has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32746G-EVAL2 has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32756G-EVAL2 has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F0308-DISCO has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F072B-DISCO has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F0DISCOVERY has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F3348-DISCO has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F3DISCOVERY has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F401C-DISCO has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F407G-DISC1 has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F411E-DISCO has no document id list !
+2025-01-24 13:25:07,283 [WARN] DbBoards:127 - board STM32F412G-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F413H-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F429I-DISC1 has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F469I-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F723E-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F7308-DK has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F746G-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F7508-DK has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F769I-DISC1 has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F769I-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F769I-EVAL has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32F779I-EVAL has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32G0316-DISCO has no document id list !
+2025-01-24 13:25:07,284 [WARN] DbBoards:127 - board STM32G071B-DISCO has no document id list !
+2025-01-24 13:25:07,285 [WARN] DbBoards:127 - board STM32G081B-EVAL has no document id list !
+2025-01-24 13:25:07,285 [WARN] DbBoards:127 - board STM32G474E-EVAL has no document id list !
+2025-01-24 13:25:07,285 [WARN] DbBoards:127 - board STM32G474E-EVAL1 has no document id list !
+2025-01-24 13:25:07,285 [WARN] DbBoards:127 - board STM32G484E-EVAL has no document id list !
+2025-01-24 13:25:07,285 [WARN] DbBoards:127 - board STM32H735G-DK has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H743I-EVAL has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H743I-EVAL2 has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H745I-DISCO has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H747I-DISC1 has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H747I-DISCO has no document id list !
+2025-01-24 13:25:07,286 [WARN] DbBoards:127 - board STM32H747I-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H750B-DK has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H753I-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H753I-EVAL2 has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H757I-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H7B3I-DK has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32H7B3I-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L-DISCOVERY has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L0538-DISCO has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L073Z-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L100C-DISCO has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L152C-DISCO has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L152D-EVAL has no document id list !
+2025-01-24 13:25:07,287 [WARN] DbBoards:127 - board STM32L476G-DISCO has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L476G-EVAL has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L496G-DISCO has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L4P5G-DK has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L4R9I-DISCO has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L4R9I-EVAL has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L552E-EV has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32L562E-DK has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32MP157A-DK1 has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32MP157A-EV1 has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32MP157C-DK2 has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32MP157C-EV1 has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32MP157F-EV1 has no document id list !
+2025-01-24 13:25:07,288 [WARN] DbBoards:127 - board STM32VLDISCOVERY has no document id list !
+2025-01-24 13:25:07,374 [ERROR] DbBoards:192 - No image file URL for board B-L462E-CELL1
+2025-01-24 13:25:07,567 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:08,609 [INFO] ApiDb:201 - Load user favorites file C:\Users\20102/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-01-24 13:25:08,610 [INFO] ApiDb:205 - User favorites Boards=[]
+2025-01-24 13:25:08,610 [INFO] DbBoards:206 - Set 0 / 0 favorites Boards
+2025-01-24 13:25:08,717 [ERROR] DbBoardsDocs:83 - No boards documents found !
+2025-01-24 13:25:08,718 [INFO] ApiDb:226 - Save user favorites file C:\Users\20102/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-01-24 13:25:08,718 [INFO] ApiDb:230 - User favorites Boards=[]
+2025-01-24 13:25:08,721 [INFO] DbBoardsPdsc:94 - Found 23 items
+2025-01-24 13:25:08,723 [INFO] DbBoardsPdsc:94 - Found 9 items
+2025-01-24 13:25:08,726 [INFO] DbBoardsPdsc:94 - Found 29 items
+2025-01-24 13:25:08,727 [INFO] DbBoardsPdsc:94 - Found 1 items
+2025-01-24 13:25:08,731 [INFO] DbBoardsPdsc:94 - Found 44 items
+2025-01-24 13:25:08,735 [INFO] DbBoardsPdsc:94 - Found 40 items
+2025-01-24 13:25:08,737 [INFO] DbBoardsPdsc:94 - Found 2 items
+2025-01-24 13:25:08,738 [INFO] DbBoardsPdsc:94 - Found 4 items
+2025-01-24 13:25:08,741 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (CS42L51-CNZ), n=1
+2025-01-24 13:25:08,741 [WARN] DbBoardsPdsc:258 - Board STM32H735G-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (WM8994ECS/R), n=1
+2025-01-24 13:25:08,743 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Audio, name=, username=Multi-Channel Audio Codec (CS42L51-CNZ), n=1
+2025-01-24 13:25:08,744 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Meter, name=, username=Power-metering and Temperature-monitoring with sigma-delta modulators, n=1
+2025-01-24 13:25:08,744 [WARN] DbBoardsPdsc:258 - Board STM32H7B3I-EVAL: unknown feature type=Motor, name=, username=Motor Control, n=1
+2025-01-24 13:25:08,789 [INFO] DbBoardsJson:85 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:08,798 [INFO] DbBoards:117 - Found 166 boards (149 are supported by CubeMX)
+2025-01-24 13:25:08,800 [INFO] DbBoardsDocs:145 - JSON generation date=Tue Nov 16 18:17:54 EET 2021 (1637079474)
+2025-01-24 13:25:08,804 [INFO] DbBoardsDocs:81 - Found 209 boards documents
+2025-01-24 13:25:08,805 [WARN] DbBoards:127 - board B-L475E-IOT01A2 has no document id list !
+2025-01-24 13:25:08,807 [WARN] DbBoards:127 - board NUCLEO-H743ZI has no document id list !
+2025-01-24 13:25:08,809 [WARN] DbBoards:127 - board P-NUCLEO-WB55-Nucleo has no document id list !
+2025-01-24 13:25:08,809 [WARN] DbBoards:127 - board P-NUCLEO-WB55-USBDongle has no document id list !
+2025-01-24 13:25:08,809 [WARN] DbBoards:127 - board STEVAL-BFA001V1B has no document id list !
+2025-01-24 13:25:08,809 [WARN] DbBoards:127 - board STEVAL-BFA001V2B has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STEVAL-IDP005V1 has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STEVAL-IDP005V2 has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STEVAL-MKSBOX1V1 has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STEVAL-STWINKT1 has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STEVAL-STWINKT1B has no document id list !
+2025-01-24 13:25:08,810 [WARN] DbBoards:127 - board STM32439I-EVAL2 has no document id list !
+2025-01-24 13:25:08,811 [WARN] DbBoards:127 - board STM32F401C-DISCO has no document id list !
+2025-01-24 13:25:08,812 [WARN] DbBoards:127 - board STM32F769I-DISC1 has no document id list !
+2025-01-24 13:25:08,813 [WARN] DbBoards:127 - board STM32G474E-EVAL1 has no document id list !
+2025-01-24 13:25:08,813 [WARN] DbBoards:127 - board STM32H743I-EVAL2 has no document id list !
+2025-01-24 13:25:08,813 [WARN] DbBoards:127 - board STM32H747I-DISC1 has no document id list !
+2025-01-24 13:25:08,814 [WARN] DbBoards:127 - board STM32H753I-EVAL2 has no document id list !
+2025-01-24 13:25:08,814 [WARN] DbBoards:127 - board STM32L-DISCOVERY has no document id list !
+2025-01-24 13:25:08,856 [ERROR] DbBoards:189 - Image file not found for board B-L462E-CELL1: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/B-L462E-CELL1_small.jpg
+2025-01-24 13:25:08,882 [ERROR] DbBoards:189 - Image file not found for board B-U585I-IOT02A: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/B-U585I-IOT02A_small.jpg
+2025-01-24 13:25:08,946 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-F413ZH: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo-f413zh_small.jpg
+2025-01-24 13:25:09,085 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-L552ZE-Q: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo_l552ze_q_small.jpg
+2025-01-24 13:25:09,086 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-U575ZI-Q: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo-u575zi-q_small.jpg
+2025-01-24 13:25:09,086 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB15CC: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo-wb15cc_small.jpg
+2025-01-24 13:25:09,086 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB55RG: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo-wb55rg_small.jpg
+2025-01-24 13:25:09,086 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WL55JC: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/nucleo-wl55jc-small.jpg
+2025-01-24 13:25:09,179 [ERROR] DbBoards:189 - Image file not found for board STEVAL-STWINKT1B: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/steval-stwinkt1b_small.jpg
+2025-01-24 13:25:09,383 [ERROR] DbBoards:189 - Image file not found for board STM32G0C1E-EV: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/stm32g0c1e-eval_small.jpg
+2025-01-24 13:25:09,451 [ERROR] DbBoards:189 - Image file not found for board STM32H7B3I-EVAL: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/stm32h7b3ieval_small.jpg
+2025-01-24 13:25:09,564 [ERROR] DbBoards:189 - Image file not found for board STM32U575I-EV: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/stm32u575i-ev_small.jpg
+2025-01-24 13:25:09,581 [ERROR] DbBoards:189 - Image file not found for board STM32WB5MM-DK: C:\ST\STM32CubeIDE_1.4.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.0.0.202007160824\\db\/plugins/mcufinder/images/boards/STM32WB5MM-DK_small.jpg
+2025-01-24 13:25:09,582 [INFO] ApiDb:201 - Load user favorites file C:\Users\20102/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-01-24 13:25:09,582 [INFO] ApiDb:205 - User favorites Boards=[]
+2025-01-24 13:25:09,582 [INFO] DbBoards:206 - Set 0 / 0 favorites Boards
+2025-01-24 13:25:09,696 [ERROR] MultiScanPanel:793 - Unable to refresh data
+2025-01-24 13:25:09,697 [INFO] McuFilterPanel:245 - Update 0 favorites MCUs
+2025-01-24 13:25:10,212 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:10,578 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:10,633 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:11,093 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:11,509 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:11,939 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:12,323 [ERROR] ServerAccessManage:947 - Problem, file not found on Server
+2025-01-24 13:25:12,889 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-IPS.pdsc
+2025-01-24 13:25:13,594 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:14,311 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-MEMS1.pdsc
+2025-01-24 13:25:16,604 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:19,611 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:22,614 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:25,050 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-TCPP.pdsc
+2025-01-24 13:25:25,614 [WARN] MainUpdater:1087 - Updater busy. Cannot search thirdparties
+2025-01-24 13:25:26,249 [INFO] ServerAccessManage:348 - Download File STMicroelectronics.X-CUBE-TOUCHGFX.pdsc
+2025-01-24 13:25:28,624 [ERROR] IntegrityCheckThread:67 - Unexpected exception IntegrityCheckThread Thread:
+2025-01-24 13:25:28,624 [ERROR] IntegrityCheckThread:70 - java.lang.Exception: Updater error
+	at com.st.microxplorer.plugins.thirdparty.engine.IntegrityCheckThread.getUpdaterThirdPartyList(IntegrityCheckThread.java:296)
+	at com.st.microxplorer.plugins.thirdparty.engine.IntegrityCheckThread.runProcess(IntegrityCheckThread.java:84)
+	at com.st.microxplorer.plugins.thirdparty.engine.IntegrityCheckThread.run(IntegrityCheckThread.java:65)
+
+2025-01-24 13:25:28,625 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:28,818 [INFO] IntegrityCheckThread:76 - exiting critical section [integrity check]
+2025-01-24 13:25:28,818 [INFO] IntegrityCheckThread:79 - End integrity checks thread
+2025-01-24 13:25:43,305 [INFO] ServerAccessManage:348 - Download File quantropi.X-CUBE-qispace-sdk-base.pdsc
+2025-01-24 13:25:44,214 [INFO] CheckServerUpdateThread:102 - End of CheckServer Thread
+2025-01-24 13:25:44,220 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:44,363 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:44,609 [WARN] PopulateThirdPartyThread:96 - Error when creating pack: C:/Users/20102/.stm32cubemx/thirdparties/pdsc/STMicroelectronics.X-CUBE-BLEMGR.pdsc
+2025-01-24 13:25:44,611 [WARN] PopulateThirdPartyThread:96 - Error when creating pack: C:/Users/20102/.stm32cubemx/thirdparties/pdsc/STMicroelectronics.X-CUBE-FREERTOS.pdsc
+2025-01-24 13:25:44,620 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:44,848 [WARN] PopulateThirdPartyThread:96 - Error when creating pack: C:/Users/20102/.stm32cubemx/thirdparties/pdsc/STMicroelectronics.X-CUBE-IPS.pdsc
+2025-01-24 13:25:45,208 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:45,314 [WARN] PopulateThirdPartyThread:96 - Error when creating pack: C:/Users/20102/.stm32cubemx/thirdparties/pdsc/STMicroelectronics.X-CUBE-TCPP.pdsc
+2025-01-24 13:25:45,320 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:45,645 [WARN] PopulateThirdPartyThread:96 - Error when creating pack: C:/Users/20102/.stm32cubemx/thirdparties/pdsc/quantropi.X-CUBE-qispace-sdk-base.pdsc
+2025-01-24 13:25:45,645 [INFO] PopulateThirdPartyThread:50 - Ending populate Thread
+2025-01-24 13:25:45,645 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:25:45,882 [INFO] Engine:289 - softwarePackList size : 113
+2025-01-24 13:25:45,904 [INFO] Engine:301 - compute dependency for SwPack FP-ATR-ASTRA1 have been done, and update is requested
+2025-01-24 13:25:45,953 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:25:46,015 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ALS have been done, and update is requested
+2025-01-24 13:25:46,064 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLE1 have been done, and update is requested
+2025-01-24 13:25:46,118 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLE2 have been done, and update is requested
+2025-01-24 13:25:46,201 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLEMGR have been done, and update is requested
+2025-01-24 13:25:46,246 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,246 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,247 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:46,248 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-DISPLAY have been done, no update is requested
+2025-01-24 13:25:46,268 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-EEPRMA1 have been done, and update is requested
+2025-01-24 13:25:46,315 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-GNSS1 have been done, and update is requested
+2025-01-24 13:25:46,357 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ISPU have been done, and update is requested
+2025-01-24 13:25:48,869 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:25:48,916 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC4 have been done, and update is requested
+2025-01-24 13:25:48,947 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC7 have been done, and update is requested
+2025-01-24 13:25:49,000 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-SFXS2LP1 have been done, and update is requested
+2025-01-24 13:25:49,142 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-SUBG2 have been done, and update is requested
+2025-01-24 13:25:49,222 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-TOF1 have been done, and update is requested
+2025-01-24 13:25:49,245 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:25:49,254 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ALGOBUILD have been done, and update is requested
+2025-01-24 13:25:49,294 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7 have been done, and update is requested
+2025-01-24 13:25:49,346 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-F4 have been done, and update is requested
+2025-01-24 13:25:49,398 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-F7 have been done, and update is requested
+2025-01-24 13:25:49,441 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-L4 have been done, and update is requested
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,467 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,468 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,469 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:49,470 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-AZRTOS-L5 have been done, no update is requested
+2025-01-24 13:25:49,537 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-G0 have been done, and update is requested
+2025-01-24 13:25:49,604 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-G4 have been done, and update is requested
+2025-01-24 13:25:49,635 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-WL have been done, and update is requested
+2025-01-24 13:25:49,656 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-wolfSSL have been done, and update is requested
+2025-01-24 13:25:49,697 [INFO] Engine:305 - compute dependency for SwPack I-CUBE-UNISONRTOS have been done, no update is requested
+2025-01-24 13:25:50,315 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-embOS have been done, and update is requested
+2025-01-24 13:25:50,336 [INFO] Engine:301 - compute dependency for SwPack I-Cube-SoM-uGOAL have been done, and update is requested
+2025-01-24 13:25:50,370 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-CANOPEN have been done, and update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack FreeRTOS have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack lwIP have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack lwIP have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack MBEDTLS have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack MBEDTLS have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack PDM2PCM have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack PDM2PCM have been done, no update is requested
+2025-01-24 13:25:50,408 [INFO] Engine:305 - compute dependency for SwPack PDM2PCM have been done, no update is requested
+2025-01-24 13:25:50,413 [INFO] Engine:305 - compute dependency for SwPack USB_DEVICE have been done, no update is requested
+2025-01-24 13:25:50,413 [INFO] Engine:305 - compute dependency for SwPack USB_DEVICE have been done, no update is requested
+2025-01-24 13:25:50,413 [INFO] Engine:305 - compute dependency for SwPack USB_DEVICE have been done, no update is requested
+2025-01-24 13:25:50,418 [INFO] Engine:305 - compute dependency for SwPack USB_HOST have been done, no update is requested
+2025-01-24 13:25:50,418 [INFO] Engine:305 - compute dependency for SwPack USB_HOST have been done, no update is requested
+2025-01-24 13:25:50,424 [INFO] Engine:301 - compute dependency for SwPack FP-ATR-ASTRA1 have been done, and update is requested
+2025-01-24 13:25:50,467 [INFO] Engine:301 - compute dependency for SwPack FP-ATR-SIGFOX1 have been done, and update is requested
+2025-01-24 13:25:50,507 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:25:50,556 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLEMGR have been done, and update is requested
+2025-01-24 13:25:50,678 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-TOF1 have been done, and update is requested
+2025-01-24 13:25:50,698 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLE1 have been done, and update is requested
+2025-01-24 13:25:50,727 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLEMGR have been done, and update is requested
+2025-01-24 13:25:50,751 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ISPU have been done, and update is requested
+2025-01-24 13:25:53,088 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:25:53,254 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC4 have been done, and update is requested
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,280 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,281 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,282 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,283 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,284 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,284 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,284 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:25:53,284 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-AZRTOS-L5 have been done, no update is requested
+2025-01-24 13:25:53,311 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-WB have been done, and update is requested
+2025-01-24 13:25:53,368 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7 have been done, and update is requested
+2025-01-24 13:25:53,403 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-EEPRMA1 have been done, and update is requested
+2025-01-24 13:25:53,421 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:25:53,432 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC4 have been done, and update is requested
+2025-01-24 13:25:53,456 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:25:54,871 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] withoutVersionV1.8.4
+2025-01-24 13:25:54,872 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] withoutVersionV1.8.3
+2025-01-24 13:25:54,873 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] withoutVersionV1.8.2
+2025-01-24 13:25:54,874 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] withoutVersionV1.8.1
+2025-01-24 13:25:54,874 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] withoutVersionV1.8.0
+2025-01-24 13:25:57,003 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:25:57,026 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:25:57,061 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLEMGR have been done, and update is requested
+2025-01-24 13:25:57,826 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-embOS have been done, and update is requested
+2025-01-24 13:25:57,853 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-Cesium have been done, and update is requested
+2025-01-24 13:25:58,187 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-TOF1 have been done, and update is requested
+2025-01-24 13:25:58,207 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:25:58,210 [INFO] Engine:301 - compute dependency for SwPack FP-ATR-ASTRA1 have been done, and update is requested
+2025-01-24 13:26:02,428 [INFO] ApiDb:226 - Save user favorites file C:\Users\20102/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-01-24 13:26:02,429 [INFO] ApiDb:230 - User favorites MCUs=[]
+2025-01-24 13:26:03,994 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:26:04,044 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7 have been done, and update is requested
+2025-01-24 13:26:04,086 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-G4 have been done, and update is requested
+2025-01-24 13:26:04,111 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:26:04,135 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:04,147 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC7 have been done, and update is requested
+2025-01-24 13:26:04,211 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-L4 have been done, and update is requested
+2025-01-24 13:26:04,243 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-WL have been done, and update is requested
+2025-01-24 13:26:04,265 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:04,270 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:26:04,333 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-BLE1 have been done, and update is requested
+2025-01-24 13:26:04,351 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,351 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,351 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,351 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,351 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,352 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [ERROR] DependencyParser:1297 - StateRcvOpen_Cte Bad Token : )
+2025-01-24 13:26:04,353 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-AZRTOS-L5 have been done, no update is requested
+2025-01-24 13:26:04,365 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-WB have been done, and update is requested
+2025-01-24 13:26:04,402 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC6 have been done, and update is requested
+2025-01-24 13:26:04,420 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:04,442 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-EEPRMA1 have been done, and update is requested
+2025-01-24 13:26:04,465 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ISPU have been done, and update is requested
+2025-01-24 13:26:06,814 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:26:06,833 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:06,853 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7 have been done, and update is requested
+2025-01-24 13:26:06,873 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:26:06,916 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC6 have been done, and update is requested
+2025-01-24 13:26:06,943 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-SAFEA1 have been done, and update is requested
+2025-01-24 13:26:06,960 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:06,971 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ALGOBUILD have been done, and update is requested
+2025-01-24 13:26:07,005 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7RS have been done, and update is requested
+2025-01-24 13:26:07,023 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-wolfMQTT have been done, and update is requested
+2025-01-24 13:26:09,095 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:26:09,114 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:09,131 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AZRTOS-H7 have been done, and update is requested
+2025-01-24 13:26:09,149 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-wolfTPM have been done, and update is requested
+2025-01-24 13:26:09,167 [INFO] Engine:301 - compute dependency for SwPack I-CUBE-wolfSSH have been done, and update is requested
+2025-01-24 13:26:09,187 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:26:09,211 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-GNSS1 have been done, and update is requested
+2025-01-24 13:26:09,233 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-ISPU have been done, and update is requested
+2025-01-24 13:26:09,268 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC9 have been done, and update is requested
+2025-01-24 13:26:09,303 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-NFC10 have been done, and update is requested
+2025-01-24 13:26:09,321 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:09,326 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-WB05N have been done, and update is requested
+2025-01-24 13:26:09,346 [INFO] Engine:301 - compute dependency for SwPack FP-ATR-ASTRA1 have been done, and update is requested
+2025-01-24 13:26:09,367 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-AI have been done, and update is requested
+2025-01-24 13:26:09,393 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-GNSS1 have been done, and update is requested
+2025-01-24 13:26:11,710 [INFO] Engine:301 - compute dependency for SwPack X-CUBE-MEMS1 have been done, and update is requested
+2025-01-24 13:26:11,729 [INFO] Engine:305 - compute dependency for SwPack X-CUBE-TOUCHGFX have been done, no update is requested
+2025-01-24 13:26:11,729 [INFO] ThirdPartyDb:299 - Save Third Party DataBase File (C:/Users/20102/.stm32cubemx/plugins/thirdparty/db/thirdparties_db.xml) [forced]
+2025-01-24 13:26:11,901 [INFO] LoadServerUpdatesThread:309 - End of LoadServerUpdate Thread
+2025-01-25 08:56:54,655 [INFO] Activator:178 - 
+
+
+2025-01-25 08:56:54,665 [INFO] Activator:179 - !SESSION log4j initialized
